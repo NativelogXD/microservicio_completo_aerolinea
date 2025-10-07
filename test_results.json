@@ -1,0 +1,822 @@
+{
+  "Aviones": {
+    "GetAvionByIdTool": {
+      "status": "❌ Error",
+      "query": "dame el avion con id 1",
+      "result": {
+        "data": {
+          "data": {
+            "result": null
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "get_avion_by_id"
+        }
+      }
+    },
+    "GetTotalAvionCountTool": {
+      "status": "❌ Error",
+      "query": "cuantos aviones hay en total",
+      "result": {
+        "data": {
+          "args": {},
+          "message": "Error al ejecutar herramienta get_total_avion_count: [TextContent(type='text', text='Error executing tool get_total_avion_count: Error al contar aviones: {\\'status\\': \\'error\\', \\'code\\': 307, \\'message\\': \"Redirect response \\'307 Temporary Redirect\\' for url \\'http://aviones-api:8000/aviones\\'\\\\nRedirect location: \\'http://aviones-api:8000/aviones/\\'\\\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307\", \\'url\\': \\'http://aviones-api:8000/aviones\\', \\'body\\': \\'\\'}', annotations=None, meta=None)]",
+          "status": "error",
+          "tool": "get_total_avion_count"
+        }
+      }
+    },
+    "GetAvionesByEstadoTool": {
+      "status": "❌ Error",
+      "query": "dame los aviones en estado disponible",
+      "result": {
+        "data": {
+          "args": {
+            "estado": "disponible"
+          },
+          "message": "Error al ejecutar herramienta get_aviones_by_estado: [TextContent(type='text', text='Error executing tool get_aviones_by_estado: Error HTTP: {\\'status\\': \\'error\\', \\'code\\': 404, \\'message\\': \"Client error \\'404 Not Found\\' for url \\'http://aviones-api:8000/estado/disponible\\'\\\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\", \\'url\\': \\'http://aviones-api:8000/estado/disponible\\', \\'body\\': \\'{\"detail\":\"Not Found\"}\\'}', annotations=None, meta=None)]",
+          "status": "error",
+          "tool": "get_aviones_by_estado"
+        }
+      }
+    },
+    "GetAvionesByAerolineaTool": {
+      "status": "❌ Error",
+      "query": "dame los aviones de la aerolinea Avianca",
+      "result": {
+        "data": {
+          "args": {
+            "aerolinea": "avianca"
+          },
+          "message": "Error al ejecutar herramienta get_aviones_by_aerolinea: [TextContent(type='text', text='Error executing tool get_aviones_by_aerolinea: Error HTTP: {\\'status\\': \\'error\\', \\'code\\': 404, \\'message\\': \"Client error \\'404 Not Found\\' for url \\'http://aviones-api:8000/aerolinea/avianca\\'\\\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404\", \\'url\\': \\'http://aviones-api:8000/aerolinea/avianca\\', \\'body\\': \\'{\"detail\":\"Not Found\"}\\'}', annotations=None, meta=None)]",
+          "status": "error",
+          "tool": "get_aviones_by_aerolinea"
+        }
+      }
+    },
+    "GetAvionesByFechaFabricacionTool": {
+      "status": "❌ Error",
+      "query": "dame los aviones fabricados en 2018-05-15",
+      "result": {
+        "data": {
+          "args": {},
+          "message": "Error al ejecutar herramienta get_total_avion_count: [TextContent(type='text', text='Error executing tool get_total_avion_count: Error al contar aviones: {\\'status\\': \\'error\\', \\'code\\': 307, \\'message\\': \"Redirect response \\'307 Temporary Redirect\\' for url \\'http://aviones-api:8000/aviones\\'\\\\nRedirect location: \\'http://aviones-api:8000/aviones/\\'\\\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307\", \\'url\\': \\'http://aviones-api:8000/aviones\\', \\'body\\': \\'\\'}', annotations=None, meta=None)]",
+          "status": "error",
+          "tool": "get_total_avion_count"
+        }
+      }
+    },
+    "CreateAvionTool": {
+      "status": "❌ Error",
+      "query": "crear avion modelo=Airbus A320 capacidad=180 aerolinea=Avianca estado=disponible fecha_fabricacion=2018-05-15",
+      "result": {
+        "data": {
+          "args": {},
+          "message": "Error al ejecutar herramienta get_total_avion_count: [TextContent(type='text', text='Error executing tool get_total_avion_count: Error al contar aviones: {\\'status\\': \\'error\\', \\'code\\': 307, \\'message\\': \"Redirect response \\'307 Temporary Redirect\\' for url \\'http://aviones-api:8000/aviones\\'\\\\nRedirect location: \\'http://aviones-api:8000/aviones/\\'\\\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307\", \\'url\\': \\'http://aviones-api:8000/aviones\\', \\'body\\': \\'\\'}', annotations=None, meta=None)]",
+          "status": "error",
+          "tool": "get_total_avion_count"
+        }
+      }
+    }
+  },
+  "Pagos": {
+    "PagosGetAllTool": {
+      "status": "❌ Error",
+      "query": "dame todos los pagos",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "estado": "COMPLETADO",
+                "fecha": "2025-10-06T00:00:00Z",
+                "id": 1,
+                "metodo_pago": "TARJETA",
+                "moneda": "USD",
+                "monto": 100.0,
+                "reserva": "0a517278-4efa-4a43-a78d-d23130a7023c"
+              },
+              {
+                "estado": "PENDIENTE",
+                "fecha": "2025-10-06T00:00:00Z",
+                "id": 2,
+                "metodo_pago": "TARJETA",
+                "moneda": "USD",
+                "monto": 47.0,
+                "reserva": "0a517278-4efa-4a43-a78d-d23130a7023c"
+              },
+              {
+                "estado": "PENDIENTE",
+                "fecha": "2025-10-07T00:00:00Z",
+                "id": 3,
+                "metodo_pago": null,
+                "moneda": "PEN",
+                "monto": 47.0,
+                "reserva": "0a517278-4efa-4a43-a78d-d23130a7023c"
+              },
+              {
+                "estado": "COMPLETADO",
+                "fecha": "2024-09-02T00:00:00Z",
+                "id": 4,
+                "metodo_pago": "TARJETA",
+                "moneda": "USD",
+                "monto": 100.5,
+                "reserva": "7f696b1e-18e3-41fd-9c0b-12c95149d7e4"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "pagos_get_all"
+        }
+      }
+    },
+    "PagosGetByIdTool": {
+      "status": "❌ Error",
+      "query": "dame el pago con id 1",
+      "result": {
+        "data": {
+          "data": {
+            "result": {
+              "estado": "COMPLETADO",
+              "fecha": "2025-10-06T00:00:00Z",
+              "id": 1,
+              "metodo_pago": "TARJETA",
+              "moneda": "USD",
+              "monto": 100.0,
+              "reserva": "0a517278-4efa-4a43-a78d-d23130a7023c"
+            }
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "pagos_get_by_id"
+        }
+      }
+    },
+    "PagosBuscarPorEstadoTool": {
+      "status": "❌ Error",
+      "query": "dame los pagos en estado PENDIENTE",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "estado": "PENDIENTE",
+                "fecha": "2025-10-06T00:00:00Z",
+                "id": 2,
+                "metodo_pago": "TARJETA",
+                "moneda": "USD",
+                "monto": 47.0,
+                "reserva": "0a517278-4efa-4a43-a78d-d23130a7023c"
+              },
+              {
+                "estado": "PENDIENTE",
+                "fecha": "2025-10-07T00:00:00Z",
+                "id": 3,
+                "metodo_pago": null,
+                "moneda": "PEN",
+                "monto": 47.0,
+                "reserva": "0a517278-4efa-4a43-a78d-d23130a7023c"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "pagos_buscar_por_estado"
+        }
+      }
+    },
+    "PagosBuscarPorReservaTool": {
+      "status": "❌ Error",
+      "query": "dame los pagos de la reserva 0a517278-4efa-4a43-a78d-d23130a7023c",
+      "result": {
+        "data": {
+          "data": {
+            "result": []
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "pagos_buscar_por_reserva"
+        }
+      }
+    },
+    "PagosBuscarPorMonedaTool": {
+      "status": "❌ Error",
+      "query": "dame los pagos en moneda USD",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "estado": "COMPLETADO",
+                "fecha": "2025-10-06T00:00:00Z",
+                "id": 1,
+                "metodo_pago": "TARJETA",
+                "moneda": "USD",
+                "monto": 100.0,
+                "reserva": "0a517278-4efa-4a43-a78d-d23130a7023c"
+              },
+              {
+                "estado": "PENDIENTE",
+                "fecha": "2025-10-06T00:00:00Z",
+                "id": 2,
+                "metodo_pago": "TARJETA",
+                "moneda": "USD",
+                "monto": 47.0,
+                "reserva": "0a517278-4efa-4a43-a78d-d23130a7023c"
+              },
+              {
+                "estado": "COMPLETADO",
+                "fecha": "2024-09-02T00:00:00Z",
+                "id": 4,
+                "metodo_pago": "TARJETA",
+                "moneda": "USD",
+                "monto": 100.5,
+                "reserva": "7f696b1e-18e3-41fd-9c0b-12c95149d7e4"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "pagos_buscar_por_moneda"
+        }
+      }
+    },
+    "PagosBuscarPorMontoTool": {
+      "status": "❌ Error",
+      "query": "dame los pagos con monto 47.0",
+      "result": {
+        "data": {
+          "data": {
+            "result": []
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "pagos_buscar_por_moneda"
+        }
+      }
+    },
+    "PagosBuscarPorFechaTool": {
+      "status": "❌ Error",
+      "query": "dame los pagos de la fecha 2025-10-05",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "estado": "COMPLETADO",
+                "fecha": "2025-10-06T00:00:00Z",
+                "id": 1,
+                "metodo_pago": "TARJETA",
+                "moneda": "USD",
+                "monto": 100.0,
+                "reserva": "0a517278-4efa-4a43-a78d-d23130a7023c"
+              },
+              {
+                "estado": "PENDIENTE",
+                "fecha": "2025-10-06T00:00:00Z",
+                "id": 2,
+                "metodo_pago": "TARJETA",
+                "moneda": "USD",
+                "monto": 47.0,
+                "reserva": "0a517278-4efa-4a43-a78d-d23130a7023c"
+              },
+              {
+                "estado": "PENDIENTE",
+                "fecha": "2025-10-07T00:00:00Z",
+                "id": 3,
+                "metodo_pago": null,
+                "moneda": "PEN",
+                "monto": 47.0,
+                "reserva": "0a517278-4efa-4a43-a78d-d23130a7023c"
+              },
+              {
+                "estado": "COMPLETADO",
+                "fecha": "2024-09-02T00:00:00Z",
+                "id": 4,
+                "metodo_pago": "TARJETA",
+                "moneda": "USD",
+                "monto": 100.5,
+                "reserva": "7f696b1e-18e3-41fd-9c0b-12c95149d7e4"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "pagos_get_all"
+        }
+      }
+    },
+    "PagosBuscarPorMetodoTool": {
+      "status": "❌ Error",
+      "query": "dame los pagos con método TARJETA",
+      "result": {
+        "data": {
+          "args": {
+            "metodo": "tarjeta"
+          },
+          "message": "Error al ejecutar herramienta pagos_buscar_por_metodo: [TextContent(type='text', text='Error executing tool pagos_buscar_por_metodo: Error HTTP: {\\'status\\': \\'error\\', \\'code\\': 500, \\'message\\': \"Server error \\'500 Internal Server Error\\' for url \\'http://api-gateway:8080/ServicePago/buscar/metodo/tarjeta\\'\\\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500\", \\'url\\': \\'http://api-gateway:8080/ServicePago/buscar/metodo/tarjeta\\', \\'body\\': \\'{\"statusCode\":500,\"message\":\"Internal server error\"}\\'}', annotations=None, meta=None)]",
+          "status": "error",
+          "tool": "pagos_buscar_por_metodo"
+        }
+      }
+    },
+    "PagosCrearTool": {
+      "status": "❌ Error",
+      "query": "crear pago monto=47.0 fecha=2025-10-05 estado=PENDIENTE moneda=USD reserva=0a517278-4efa-4a43-a78d-d23130a7023c metodo_pago=TARJETA",
+      "result": {
+        "data": {
+          "message": "Error al procesar con el modelo de lenguaje: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name \"additional_properties\" at \\'tools[0].function_declarations[28].parameters.properties[0].value\\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.BadRequest', 'fieldViolations': [{'field': 'tools[0].function_declarations[28].parameters.properties[0].value', 'description': 'Invalid JSON payload received. Unknown name \"additional_properties\" at \\'tools[0].function_declarations[28].parameters.properties[0].value\\': Cannot find field.'}]}]}}",
+          "status": "error"
+        }
+      }
+    }
+  },
+  "Reservas": {
+    "ReservasGetAllTool": {
+      "status": "❌ Error",
+      "query": "dame todas las reservas",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "estado": "CONFIRMADA",
+                "id": "0a517278-4efa-4a43-a78d-d23130a7023c",
+                "numasiento": "12A",
+                "usuario": "alice",
+                "vuelo": "V123"
+              },
+              {
+                "estado": "CONFIRMADA",
+                "id": "55322bbe-cc79-4b62-82b5-9210d977f2be",
+                "numasiento": "12A",
+                "usuario": "con",
+                "vuelo": "ABC123"
+              },
+              {
+                "estado": "PENDIENTE",
+                "id": "7f696b1e-18e3-41fd-9c0b-12c95149d7e4",
+                "numasiento": "12A",
+                "usuario": "jua",
+                "vuelo": "LA123"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "reservas_get_all"
+        }
+      }
+    },
+    "ReservasGetByIdTool": {
+      "status": "❌ Error",
+      "query": "dame la reserva con id 0a517278-4efa-4a43-a78d-d23130a7023c",
+      "result": {
+        "data": {
+          "data": {
+            "result": null
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "reservas_get_by_id"
+        }
+      }
+    },
+    "ReservasBuscarPorUsuarioTool": {
+      "status": "❌ Error",
+      "query": "dame las reservas del usuario alice",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "estado": "CONFIRMADA",
+                "id": "0a517278-4efa-4a43-a78d-d23130a7023c",
+                "numasiento": "12A",
+                "usuario": "alice",
+                "vuelo": "V123"
+              },
+              {
+                "estado": "CONFIRMADA",
+                "id": "55322bbe-cc79-4b62-82b5-9210d977f2be",
+                "numasiento": "12A",
+                "usuario": "con",
+                "vuelo": "ABC123"
+              },
+              {
+                "estado": "PENDIENTE",
+                "id": "7f696b1e-18e3-41fd-9c0b-12c95149d7e4",
+                "numasiento": "12A",
+                "usuario": "jua",
+                "vuelo": "LA123"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "reservas_get_all"
+        }
+      }
+    },
+    "ReservasBuscarPorEstadoTool": {
+      "status": "❌ Error",
+      "query": "dame las reservas en estado CONFIRMADA",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "estado": "CONFIRMADA",
+                "id": "0a517278-4efa-4a43-a78d-d23130a7023c",
+                "numasiento": "12A",
+                "usuario": "alice",
+                "vuelo": "V123"
+              },
+              {
+                "estado": "CONFIRMADA",
+                "id": "55322bbe-cc79-4b62-82b5-9210d977f2be",
+                "numasiento": "12A",
+                "usuario": "con",
+                "vuelo": "ABC123"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "reservas_buscar_por_estado"
+        }
+      }
+    },
+    "ReservasBuscarPorVueloTool": {
+      "status": "❌ Error",
+      "query": "dame las reservas del vuelo V123",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "estado": "CONFIRMADA",
+                "id": "0a517278-4efa-4a43-a78d-d23130a7023c",
+                "numasiento": "12A",
+                "usuario": "alice",
+                "vuelo": "V123"
+              },
+              {
+                "estado": "CONFIRMADA",
+                "id": "55322bbe-cc79-4b62-82b5-9210d977f2be",
+                "numasiento": "12A",
+                "usuario": "con",
+                "vuelo": "ABC123"
+              },
+              {
+                "estado": "PENDIENTE",
+                "id": "7f696b1e-18e3-41fd-9c0b-12c95149d7e4",
+                "numasiento": "12A",
+                "usuario": "jua",
+                "vuelo": "LA123"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "reservas_get_all"
+        }
+      }
+    },
+    "ReservasContarTool": {
+      "status": "❌ Error",
+      "query": "cuantas reservas hay en total",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "estado": "CONFIRMADA",
+                "id": "0a517278-4efa-4a43-a78d-d23130a7023c",
+                "numasiento": "12A",
+                "usuario": "alice",
+                "vuelo": "V123"
+              },
+              {
+                "estado": "CONFIRMADA",
+                "id": "55322bbe-cc79-4b62-82b5-9210d977f2be",
+                "numasiento": "12A",
+                "usuario": "con",
+                "vuelo": "ABC123"
+              },
+              {
+                "estado": "PENDIENTE",
+                "id": "7f696b1e-18e3-41fd-9c0b-12c95149d7e4",
+                "numasiento": "12A",
+                "usuario": "jua",
+                "vuelo": "LA123"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "reservas_get_all"
+        }
+      }
+    },
+    "ReservasContarPorEstadoTool": {
+      "status": "❌ Error",
+      "query": "cuantas reservas hay en estado CONFIRMADA",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "estado": "CONFIRMADA",
+                "id": "0a517278-4efa-4a43-a78d-d23130a7023c",
+                "numasiento": "12A",
+                "usuario": "alice",
+                "vuelo": "V123"
+              },
+              {
+                "estado": "CONFIRMADA",
+                "id": "55322bbe-cc79-4b62-82b5-9210d977f2be",
+                "numasiento": "12A",
+                "usuario": "con",
+                "vuelo": "ABC123"
+              },
+              {
+                "estado": "PENDIENTE",
+                "id": "7f696b1e-18e3-41fd-9c0b-12c95149d7e4",
+                "numasiento": "12A",
+                "usuario": "jua",
+                "vuelo": "LA123"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "reservas_get_all"
+        }
+      }
+    },
+    "ReservasCrearTool": {
+      "status": "❌ Error",
+      "query": "crear reserva usuario=alice vuelo=V123 estado=CONFIRMADA numasiento=12A",
+      "result": {
+        "data": {
+          "message": "Error al procesar con el modelo de lenguaje: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name \"additional_properties\" at \\'tools[0].function_declarations[28].parameters.properties[0].value\\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.BadRequest', 'fieldViolations': [{'field': 'tools[0].function_declarations[28].parameters.properties[0].value', 'description': 'Invalid JSON payload received. Unknown name \"additional_properties\" at \\'tools[0].function_declarations[28].parameters.properties[0].value\\': Cannot find field.'}]}]}}",
+          "status": "error"
+        }
+      }
+    }
+  },
+  "Mantenimientos": {
+    "MantenimientosGetAllTool": {
+      "status": "❌ Error",
+      "query": "dame todos los mantenimientos",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "avion_id": "AV-100",
+                "costo": 250.0,
+                "descripcion": "Cambio de filtros",
+                "estado": "PE",
+                "fecha": "2024-09-01T00:00:00",
+                "id": "40c7df15-5cbf-422d-8269-0b14d95df0e0",
+                "responsable": "Carlos",
+                "tipo": "revisio"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "mantenimientos_get_all"
+        }
+      }
+    },
+    "MantenimientosGetByIdTool": {
+      "status": "❌ Error",
+      "query": "dame el mantenimiento con id 40c7df15-5cbf-422d-8269-0b14d95df0e0",
+      "result": {
+        "data": {
+          "data": {
+            "result": null
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "mantenimientos_get_by_id"
+        }
+      }
+    },
+    "MantenimientosPorAvionTool": {
+      "status": "❌ Error",
+      "query": "dame los mantenimientos del avion AV-100",
+      "result": {
+        "data": {
+          "args": {},
+          "message": "Error al ejecutar herramienta get_total_avion_count: [TextContent(type='text', text='Error executing tool get_total_avion_count: Error al contar aviones: {\\'status\\': \\'error\\', \\'code\\': 307, \\'message\\': \"Redirect response \\'307 Temporary Redirect\\' for url \\'http://aviones-api:8000/aviones\\'\\\\nRedirect location: \\'http://aviones-api:8000/aviones/\\'\\\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307\", \\'url\\': \\'http://aviones-api:8000/aviones\\', \\'body\\': \\'\\'}', annotations=None, meta=None)]",
+          "status": "error",
+          "tool": "get_total_avion_count"
+        }
+      }
+    },
+    "MantenimientosPorEstadoTool": {
+      "status": "❌ Error",
+      "query": "dame los mantenimientos en estado PE",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "avion_id": "AV-100",
+                "costo": 250.0,
+                "descripcion": "Cambio de filtros",
+                "estado": "PE",
+                "fecha": "2024-09-01T00:00:00",
+                "id": "40c7df15-5cbf-422d-8269-0b14d95df0e0",
+                "responsable": "Carlos",
+                "tipo": "revisio"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "mantenimientos_por_estado"
+        }
+      }
+    },
+    "MantenimientosCrearTool": {
+      "status": "❌ Error",
+      "query": "crear mantenimiento avion_id=AV-100 tipo=preventivo fecha=2025-10-05 responsable=Juan costo=1500.0 estado=PE descripcion=Revision general",
+      "result": {
+        "data": {
+          "args": {},
+          "message": "Error al ejecutar herramienta get_total_avion_count: [TextContent(type='text', text='Error executing tool get_total_avion_count: Error al contar aviones: {\\'status\\': \\'error\\', \\'code\\': 307, \\'message\\': \"Redirect response \\'307 Temporary Redirect\\' for url \\'http://aviones-api:8000/aviones\\'\\\\nRedirect location: \\'http://aviones-api:8000/aviones/\\'\\\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307\", \\'url\\': \\'http://aviones-api:8000/aviones\\', \\'body\\': \\'\\'}', annotations=None, meta=None)]",
+          "status": "error",
+          "tool": "get_total_avion_count"
+        }
+      }
+    }
+  },
+  "Usuarios": {
+    "UsuariosGetAllTool": {
+      "status": "❌ Error",
+      "query": "dame todos los usuarios",
+      "result": {
+        "data": {
+          "data": {
+            "result": [
+              {
+                "apellido": "Pérez",
+                "cedula": "1234567890",
+                "contrasenia": "$2a$10$6fMzSgc/2YVfnf5m/DLyGOn8QuBLQRX6t9P.iSqgAaCuQAsCsuVDG",
+                "direccion": "Calle Principal 123",
+                "email": " juan.perez@ejemplo.com ",
+                "id": 1,
+                "nombre": "Juan",
+                "reservaId": "1",
+                "rol": "Usuario",
+                "telefono": "0999999999"
+              }
+            ]
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "usuarios_get_all"
+        }
+      }
+    },
+    "UsuarioGetByIdTool": {
+      "status": "❌ Error",
+      "query": "dame el usuario con id 1",
+      "result": {
+        "data": {
+          "data": {
+            "result": {
+              "apellido": "Pérez",
+              "cedula": "1234567890",
+              "contrasenia": "$2a$10$6fMzSgc/2YVfnf5m/DLyGOn8QuBLQRX6t9P.iSqgAaCuQAsCsuVDG",
+              "direccion": "Calle Principal 123",
+              "email": " juan.perez@ejemplo.com ",
+              "id": 1,
+              "nombre": "Juan",
+              "reservaId": "1",
+              "rol": "Usuario",
+              "telefono": "0999999999"
+            }
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "usuario_get_by_id"
+        }
+      }
+    },
+    "UsuariosCountTool": {
+      "status": "❌ Error",
+      "query": "cuantos usuarios hay en total",
+      "result": {
+        "data": {
+          "data": {
+            "result": 1
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "usuarios_count"
+        }
+      }
+    },
+    "UsuariosPorEmailTool": {
+      "status": "❌ Error",
+      "query": "dame el usuario con email alice@example.com",
+      "result": {
+        "data": {
+          "data": {
+            "result": null
+          },
+          "detection_method": "patrones",
+          "from_cache": true,
+          "status": "success",
+          "tool": "usuarios_por_email"
+        }
+      }
+    },
+    "UsuariosPorCedulaTool": {
+      "status": "❌ Error",
+      "query": "dame el usuario con cedula 123456789",
+      "result": {
+        "data": {
+          "args": {
+            "cedula": "123456789"
+          },
+          "message": "Error al ejecutar herramienta usuarios_por_cedula: [TextContent(type='text', text='Error executing tool usuarios_por_cedula: Error HTTP: {\\'status\\': \\'error\\', \\'code\\': 500, \\'message\\': \"Server error \\'500 Internal Server Error\\' for url \\'http://api-gateway:8080/ServiceUsuario/api/usuarios/cedula/123456789\\'\\\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500\", \\'url\\': \\'http://api-gateway:8080/ServiceUsuario/api/usuarios/cedula/123456789\\', \\'body\\': \\'{\"timestamp\":\"2025-10-07T09:56:38.228+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/Servicio1/api/usuarios/cedula/123456789\"}\\'}', annotations=None, meta=None)]",
+          "status": "error",
+          "tool": "usuarios_por_cedula"
+        }
+      }
+    },
+    "AdminsGetAllTool": {
+      "status": "❌ Error",
+      "query": "dame todos los administradores",
+      "result": {
+        "data": {
+          "message": "Error al procesar con el modelo de lenguaje: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name \"additional_properties\" at \\'tools[0].function_declarations[28].parameters.properties[0].value\\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.BadRequest', 'fieldViolations': [{'field': 'tools[0].function_declarations[28].parameters.properties[0].value', 'description': 'Invalid JSON payload received. Unknown name \"additional_properties\" at \\'tools[0].function_declarations[28].parameters.properties[0].value\\': Cannot find field.'}]}]}}",
+          "status": "error"
+        }
+      }
+    },
+    "EmpleadosGetAllTool": {
+      "status": "❌ Error",
+      "query": "dame todos los empleados",
+      "result": {
+        "data": {
+          "message": "Error al procesar con el modelo de lenguaje: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name \"additional_properties\" at \\'tools[0].function_declarations[28].parameters.properties[0].value\\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.BadRequest', 'fieldViolations': [{'field': 'tools[0].function_declarations[28].parameters.properties[0].value', 'description': 'Invalid JSON payload received. Unknown name \"additional_properties\" at \\'tools[0].function_declarations[28].parameters.properties[0].value\\': Cannot find field.'}]}]}}",
+          "status": "error"
+        }
+      }
+    },
+    "EmpleadosPorCargoTool": {
+      "status": "❌ Error",
+      "query": "dame los empleados con cargo piloto",
+      "result": {
+        "data": {
+          "args": {
+            "cargo": "piloto"
+          },
+          "message": "Error al ejecutar herramienta empleados_por_cargo: [TextContent(type='text', text='Error executing tool empleados_por_cargo: Error HTTP: {\\'status\\': \\'error\\', \\'code\\': 500, \\'message\\': \"Server error \\'500 Internal Server Error\\' for url \\'http://api-gateway:8080/ServiceUsuario/api/empleados/cargo/piloto\\'\\\\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500\", \\'url\\': \\'http://api-gateway:8080/ServiceUsuario/api/empleados/cargo/piloto\\', \\'body\\': \\'{\"timestamp\":\"2025-10-07T09:56:40.099+00:00\",\"status\":500,\"error\":\"Internal Server Error\",\"path\":\"/Servicio1/api/empleados/cargo/piloto\"}\\'}', annotations=None, meta=None)]",
+          "status": "error",
+          "tool": "empleados_por_cargo"
+        }
+      }
+    },
+    "PersonasGetAllTool": {
+      "status": "❌ Error",
+      "query": "dame todas las personas",
+      "result": {
+        "data": {
+          "message": "Error al procesar con el modelo de lenguaje: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'Invalid JSON payload received. Unknown name \"additional_properties\" at \\'tools[0].function_declarations[28].parameters.properties[0].value\\': Cannot find field.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.BadRequest', 'fieldViolations': [{'field': 'tools[0].function_declarations[28].parameters.properties[0].value', 'description': 'Invalid JSON payload received. Unknown name \"additional_properties\" at \\'tools[0].function_declarations[28].parameters.properties[0].value\\': Cannot find field.'}]}]}}",
+          "status": "error"
+        }
+      }
+    }
+  }
+}

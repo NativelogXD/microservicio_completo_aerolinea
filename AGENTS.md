@@ -1,0 +1,3 @@
+- Cada funcion nueva debe incluir un bloque de comentario JSdoc encima.
+- Todas las variables  y funciones deben escribirse en snake_case.
+- No uses camelCase.
